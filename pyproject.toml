@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wechat-oa-card-maker"
+version = "0.1.0"
+description = "Generate 3:4 cards for WeChat Official Account image posts"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+wechat-oa-card-maker = "wechat_oa_card_maker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
